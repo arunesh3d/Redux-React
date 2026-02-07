@@ -9,3 +9,15 @@ It is often used with React to store and manage data that needs to be accessed b
 - Reducers – Functions that take the current state and an action, and return a new state.
 - Dispatch – Sends actions to the store.
 - Selectors – Functions to read specific parts of the state.
+
+### Used Library 
+
+React Router for routing
+```bash
+npm i react-router-dom
+```
+
+Redux, React-Redux, and Redux Thunk for store implementations
+```bash
+npm i redux react-redux redux-thunk
+```
